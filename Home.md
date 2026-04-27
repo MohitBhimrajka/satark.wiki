@@ -82,6 +82,16 @@ India's defence sector (CERT-Army) lacks an AI-enabled, structured platform to r
 
 ---
 
+## System Architecture
+
+![System Architecture](images/architecture-diagram.png)
+
+*Three-tier architecture — Next.js 15 (Presentation), FastAPI (Application), PostgreSQL + GCS + Gemini API (Data) — deployed on Google Cloud Run.*
+
+> For detailed architecture documentation, see [System Architecture](System-Architecture).
+
+---
+
 ## Live Demo
 
 | Service | URL |
