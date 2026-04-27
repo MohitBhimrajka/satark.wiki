@@ -4,7 +4,7 @@
 
 | Service | URL |
 |---------|-----|
-| **Frontend** | [satark-frontend-1094555524365.asia-southeast1.run.app](https://satark-frontend-1094555524365.asia-southeast1.run.app) |
+| **Frontend** | [satark.mohitbhimrajka.com](https://satark.mohitbhimrajka.com) |
 | **Backend API** | [satark-backend-1094555524365.asia-southeast1.run.app](https://satark-backend-1094555524365.asia-southeast1.run.app) |
 | **API Documentation** | [/docs](https://satark-backend-1094555524365.asia-southeast1.run.app/docs) |
 
