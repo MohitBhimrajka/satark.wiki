@@ -51,7 +51,7 @@
 | **Cloud SQL** | Managed PostgreSQL 15 database |
 | **Google Cloud Storage (GCS)** | Evidence file storage with uniform access control |
 | **Secret Manager** | Secure storage for API keys, JWT secrets, database URLs |
-| **Artifact Registry** | Docker image repository (asia-south1) |
+| **Artifact Registry** | Docker image repository (asia-southeast1) |
 | **Cloud Build** | CI/CD pipeline (build, test, deploy on push to main) |
 
 ## Development Tools

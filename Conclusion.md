@@ -8,7 +8,7 @@ Satark (सतर्क) is a fully functional, production-deployed AI-powered c
 2. **Zero-friction incident reporting** — guests can submit suspicious content without authentication, receiving a shareable case URL with AI analysis results in under 15 seconds
 3. **A comprehensive analyst workbench** — filterable, sortable incident queue with status management, analyst notes, and PDF report generation
 4. **Real-time analytics dashboard** — 6 interactive charts showing classification distribution, severity trends, and threat intelligence metrics
-5. **Production-grade deployment** — both services running on Google Cloud Run with Cloud SQL, GCS, and Secret Manager in the asia-south1 region
+5. **Production-grade deployment** — both services running on Google Cloud Run with Cloud SQL, GCS, and Secret Manager in the asia-southeast1 region
 
 The project was developed following a 6-phase implementation strategy:
 - **Phase 1:** Foundation (Docker, FastAPI, Next.js, Alembic)

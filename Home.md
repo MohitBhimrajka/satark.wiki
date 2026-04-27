@@ -96,9 +96,9 @@ India's defence sector (CERT-Army) lacks an AI-enabled, structured platform to r
 
 | Service | URL |
 |---------|-----|
-| Frontend | [satark-frontend-1094555524365.asia-south1.run.app](https://satark-frontend-1094555524365.asia-south1.run.app) |
-| Backend API | [satark-backend-1094555524365.asia-south1.run.app](https://satark-backend-1094555524365.asia-south1.run.app) |
-| API Docs | [/docs](https://satark-backend-1094555524365.asia-south1.run.app/docs) |
+| Frontend | [satark-frontend-1094555524365.asia-southeast1.run.app](https://satark-frontend-1094555524365.asia-southeast1.run.app) |
+| Backend API | [satark-backend-1094555524365.asia-southeast1.run.app](https://satark-backend-1094555524365.asia-southeast1.run.app) |
+| API Docs | [/docs](https://satark-backend-1094555524365.asia-southeast1.run.app/docs) |
 
 | Role | Email | Password |
 |------|-------|----------|
