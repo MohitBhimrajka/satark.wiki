@@ -67,9 +67,9 @@ The technical report for Google's Gemini model family describes its native multi
 | Mitigation playbooks | ✅ Auto-generated | ❌ | ❌ | ⚠️ Manual | ⚠️ Template |
 | Camera/mic capture | ✅ Browser-native | ❌ | ❌ | ❌ | ❌ |
 | PDF reports | ✅ Auto-generated | ✅ | ❌ | ✅ | ✅ |
-| Cost | 💰 Free tier | 💰 Free | 💰 Free | 💰💰💰 | 💰💰💰 |
+| Cost | Free tier | Free | Free | Enterprise (paid) | Enterprise (paid) |
 | India defence context | ✅ Built for CERT-Army | ❌ | ✅ | ❌ | ❌ |
-| Response time | ⚡ <15 seconds | ⏳ Hours | ⏳ Days | ⚡ Minutes | ⚡ Real-time |
+| Response time | <15 seconds | Hours | Days | Minutes | Real-time |
 | Open source | ✅ | ✅ | ❌ | ❌ | ❌ |
 
 ---

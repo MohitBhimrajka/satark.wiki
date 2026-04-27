@@ -29,6 +29,12 @@
 ### Workbench (Analyst View)
 ![Workbench](images/screenshot-workbench.png)
 
+### Submit Incident Form
+![Submit Incident Form](images/screenshot-submit-form.png)
+
+### AI Analysis Results
+![AI Analysis Results](images/screenshot-analysis-results.png)
+
 ## Demo Flow
 
 ### 1. Guest Submission (No Login Required)

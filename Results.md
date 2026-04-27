@@ -14,23 +14,35 @@
 
 *Figure 2: The "Try It Now" section allows guests to instantly analyze suspicious content using pre-loaded demo samples.*
 
+### Submit Incident Form
+
+![Submit Incident Form](images/screenshot-submit-form.png)
+
+*Figure 3: The "Report an Incident" form showing 6 input type cards — URL, Text, Image, Audio, Video, and Document.*
+
+### AI Analysis Results
+
+![AI Analysis Results](images/screenshot-analysis-results.png)
+
+*Figure 4: AI analysis results showing a 98/100 threat score (Critical) for a phishing URL, with classification badge, AI summary, and confidence meter.*
+
 ### Analytics Dashboard
 
 ![Dashboard](images/screenshot-dashboard.png)
 
-*Figure 3: Admin dashboard showing 4 stat cards (Total Incidents, Active Cases, Threats Detected, Avg Threat Score) and interactive charts (Incidents by Type, Classification Breakdown, Severity Distribution, Status Overview).*
+*Figure 5: Admin dashboard showing 4 stat cards (Total Incidents, Active Cases, Threats Detected, Avg Threat Score) and interactive charts (Incidents by Type, Classification Breakdown, Severity Distribution, Status Overview).*
 
 ### Analyst Workbench
 
 ![Workbench](images/screenshot-workbench.png)
 
-*Figure 4: Analyst workbench showing the incident queue with filtering, sorting, and case management capabilities.*
+*Figure 6: Analyst workbench showing the incident queue with filtering, sorting, and case management capabilities.*
 
 ### Admin Panel
 
 ![Admin Panel](images/screenshot-admin.png)
 
-*Figure 5: Admin panel for user account management and role assignment.*
+*Figure 7: Admin panel for user account management and role assignment.*
 
 ---
 
