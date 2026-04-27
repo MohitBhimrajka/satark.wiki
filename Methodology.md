@@ -25,59 +25,18 @@ The backend:
 
 The analysis runs asynchronously after the API response is sent:
 
-```
-Incident Submitted
-       │
-       ▼
-┌──────────────┐
-│ Orchestrator │ ← Determines input_type, selects analyzer
-└──────┬───────┘
-       │
-       ▼
-┌──────────────────────────────────────────┐
-│           Select Analyzer                 │
-│                                           │
-│  text → TextAnalyzer                      │
-│  url  → URLAnalyzer (+ Google Search      │
-│          grounding + URL Context)          │
-│  image → ImageAnalyzer (inline bytes)     │
-│  audio → AudioAnalyzer (Files API upload) │
-│  video → VideoAnalyzer (Files API + poll) │
-│  document → DocumentAnalyzer (Files API)  │
-└──────────────┬───────────────────────────┘
-               │
-               ▼
-┌──────────────────────────────────────────┐
-│         Gemini 3 Flash API Call           │
-│                                           │
-│  Input: Prompt template + content         │
-│  Config: response_mime_type = JSON        │
-│          response_schema = ThreatAnalysis │
-│  Concurrency: Semaphore(5)                │
-└──────────────┬───────────────────────────┘
-               │
-               ▼
-┌──────────────────────────────────────────┐
-│      Parse & Validate Response            │
-│                                           │
-│  ThreatAnalysis.model_validate_json()     │
-│  → classification, threat_score,          │
-│    confidence, summary, indicators,       │
-│    mitigation_steps, risk_factors         │
-└──────────────┬───────────────────────────┘
-               │
-               ▼
-┌──────────────────────────────────────────┐
-│         Update Database                   │
-│                                           │
-│  incident.status = "analyzed"             │
-│  incident.ai_analysis = result.dict()     │
-│  incident.classification = result.class   │
-│  incident.threat_score = result.score     │
-│  incident.priority = score_to_priority()  │
-│  audit_log.create("analyzed")             │
-└──────────────────────────────────────────┘
-```
+![AI Analysis Pipeline Flowchart](images/ai-pipeline-flowchart.png)
+
+*Figure 1: AI analysis pipeline flowchart — from incident submission through analyzer selection, Gemini API call, structured output validation, to result delivery.*
+
+The orchestrator:
+1. Receives the incident ID from the background task
+2. Loads the incident record and updates status to `analyzing`
+3. Determines the `input_type` and selects the corresponding analyzer
+4. Each analyzer builds a type-specific prompt and calls Gemini 3 Flash
+5. The response is validated against the `ThreatAnalysis` Pydantic schema
+6. Results (classification, score, IOCs, playbook) are saved to the database
+7. Status is updated to `analyzed` (or `analysis_failed` on error)
 
 ### Step 3: Frontend Polling
 
@@ -153,19 +112,9 @@ An `asyncio.Semaphore(5)` limits parallel AI calls to prevent API quota exhausti
 
 ## Data Flow
 
-```
-User Input → API Gateway → Validation → DB Insert → Background Task
-                                                          │
-                                                    AI Orchestrator
-                                                          │
-                                                    Gemini 3 Flash
-                                                          │
-                                                    Structured Output
-                                                          │
-                                                    DB Update + Audit Log
-                                                          │
-                                              Frontend Polling ← Result Display
-```
+![Data Flow Diagram](images/data-flow-diagram.png)
+
+*Figure 2: Data Flow Diagram (DFD) showing the end-to-end flow from defence personnel submission through AI analysis to analyst workbench and guest result delivery.*
 
 ---
 

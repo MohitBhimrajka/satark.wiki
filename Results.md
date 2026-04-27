@@ -1,8 +1,40 @@
 # Results & Output
 
-## System Output
+## Screenshots
 
-### Sample AI Analysis Result
+### Landing Page
+
+![Landing Page](images/screenshot-landing.png)
+
+*Figure 1: Satark landing page with hero section, feature highlights, and navigation.*
+
+### Try It Now — Quick Analysis
+
+![Try It Now Section](images/screenshot-tryitnow.png)
+
+*Figure 2: The "Try It Now" section allows guests to instantly analyze suspicious content using pre-loaded demo samples.*
+
+### Analytics Dashboard
+
+![Dashboard](images/screenshot-dashboard.png)
+
+*Figure 3: Admin dashboard showing 4 stat cards (Total Incidents, Active Cases, Threats Detected, Avg Threat Score) and interactive charts (Incidents by Type, Classification Breakdown, Severity Distribution, Status Overview).*
+
+### Analyst Workbench
+
+![Workbench](images/screenshot-workbench.png)
+
+*Figure 4: Analyst workbench showing the incident queue with filtering, sorting, and case management capabilities.*
+
+### Admin Panel
+
+![Admin Panel](images/screenshot-admin.png)
+
+*Figure 5: Admin panel for user account management and role assignment.*
+
+---
+
+## Sample AI Analysis Result
 
 When a user submits a suspicious phishing SMS text, the AI returns:
 
@@ -34,7 +66,7 @@ When a user submits a suspicious phishing SMS text, the AI returns:
 }
 ```
 
-### Performance Metrics
+## Performance Metrics
 
 | Metric | Value |
 |--------|-------|
@@ -48,7 +80,7 @@ When a user submits a suspicious phishing SMS text, the AI returns:
 | **Backend Python files** | 43 files |
 | **Frontend TypeScript files** | 89 files |
 
-### API Response Format
+## API Response Format
 
 All endpoints follow a standard envelope:
 

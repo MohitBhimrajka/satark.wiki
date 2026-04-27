@@ -2,47 +2,9 @@
 
 ## High-Level Architecture
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                        CLIENT (Browser)                             │
-│  Next.js 15 (React 19) · Tailwind CSS · Framer Motion · Recharts  │
-│  Camera (getUserMedia) · Microphone (MediaRecorder)                 │
-└───────────────────────────┬─────────────────────────────────────────┘
-                            │ HTTPS (REST API)
-                            ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                      BACKEND (FastAPI)                               │
-│  Python 3.11 · Gunicorn + Uvicorn · JWT Auth · CORS                │
-│                                                                      │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐           │
-│  │  Auth    │  │ Incidents│  │ Analyze  │  │Dashboard │           │
-│  │  Router  │  │  Router  │  │  Router  │  │  Router  │           │
-│  └────┬─────┘  └────┬─────┘  └────┬─────┘  └────┬─────┘           │
-│       │              │              │              │                 │
-│  ┌────▼──────────────▼──────────────▼──────────────▼─────┐          │
-│  │                   SERVICE LAYER                        │          │
-│  │  Auth · Incident · Dashboard · Audit · Storage · Report│          │
-│  └───────────────────────┬───────────────────────────────┘          │
-│                          │                                           │
-│  ┌───────────────────────▼───────────────────────────────┐          │
-│  │              AI SERVICE LAYER                          │          │
-│  │  ┌─────────┐  ┌──────────────┐  ┌──────────────────┐ │          │
-│  │  │ Client  │  │ Orchestrator │  │    6 Analyzers    │ │          │
-│  │  │(Gemini) │  │  (Router +   │  │ text · url ·     │ │          │
-│  │  │Singleton│  │   DB update) │  │ image · audio ·  │ │          │
-│  │  └─────────┘  └──────────────┘  │ video · document │ │          │
-│  │                                  └──────────────────┘ │          │
-│  └───────────────────────────────────────────────────────┘          │
-└───────────────────────────┬─────────────────────────────────────────┘
-                            │
-          ┌─────────────────┼─────────────────┐
-          │                 │                 │
-    ┌─────▼─────┐    ┌─────▼─────┐    ┌──────▼──────┐
-    │ Cloud SQL │    │    GCS    │    │  Gemini 3   │
-    │PostgreSQL │    │ Evidence  │    │   Flash     │
-    │   15      │    │  Bucket   │    │  (AI API)   │
-    └───────────┘    └───────────┘    └─────────────┘
-```
+![System Architecture Diagram](images/architecture-diagram.png)
+
+*Figure 1: Three-tier system architecture of Satark — Presentation (Next.js), Application (FastAPI), and Data (PostgreSQL, GCS, Gemini API) layers deployed on Google Cloud Run.*
 
 ## Architecture Explanation
 
@@ -83,6 +45,28 @@ The AI analysis follows an **async pattern**:
 - **PostgreSQL 15** (Cloud SQL) — stores all entities: users, incidents, evidence files, audit logs
 - **Google Cloud Storage** — stores uploaded evidence files with SHA-256 checksums
 - **Google Gemini API** — external AI service for threat analysis
+
+## Database Schema
+
+![Entity-Relationship Diagram](images/er-diagram.png)
+
+*Figure 2: Entity-Relationship diagram showing the 4 core entities — User, Incident, EvidenceFile, and AuditLog — with their attributes and relationships.*
+
+### Entity Descriptions
+
+| Entity | Records | Purpose |
+|--------|---------|---------|
+| **User** | Admin, analyst, and guest accounts | Authentication, role-based access, incident assignment |
+| **Incident** | Individual cyber threat submissions | Core entity — stores input, AI analysis results, status, priority |
+| **EvidenceFile** | Uploaded files (images, audio, video, docs) | Links to GCS storage with SHA-256 integrity checksums |
+| **AuditLog** | Action history on every incident | Compliance — who did what, when, from which IP |
+
+### Key Relationships
+
+- **User → Incident** (1:N) — A user can submit many incidents; guests get a UUID token instead of a user link
+- **Incident → EvidenceFile** (1:N) — Each incident can have multiple evidence file attachments
+- **Incident → AuditLog** (1:N) — Every action on an incident is logged (submission, analysis, status change, report generation)
+- **User → AuditLog** (1:N) — Actions are attributed to the acting user (or "AI_AGENT" for automated analysis)
 
 ## Modules & Components
 

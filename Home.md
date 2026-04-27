@@ -6,7 +6,7 @@
 
 ---
 
-## 👥 Team
+## Team
 
 | Name | Roll No | GitHub |
 |------|---------|--------|
@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 Project Domain
+## Project Domain
 
 **AI + Cybersecurity + Web Development**
 
@@ -24,13 +24,13 @@ Satark sits at the intersection of artificial intelligence, cybersecurity operat
 
 ---
 
-## 📝 Short Description
+## Short Description
 
 Satark is an AI-powered web portal that enables defence personnel and civilians to submit suspicious digital content — URLs, text messages, images, audio recordings, videos, and documents — for automated threat analysis. The system uses Google's Gemini 3 Flash model to classify threats, score severity, extract Indicators of Compromise (IOCs), and generate step-by-step mitigation playbooks. Analysts access a workbench to triage incidents, while admins monitor threat trends via a real-time analytics dashboard.
 
 ---
 
-## 🔍 Problem Statement
+## Problem Statement
 
 **PS ID:** 25210  
 **Title:** AI-enabled Cyber Incident & Safety Web Portal for Defence
@@ -53,7 +53,7 @@ India's defence sector (CERT-Army) lacks an AI-enabled, structured platform to r
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 1. **Build a multi-modal AI analysis pipeline** supporting 6 input types (text, URL, image, audio, video, document)
 2. **Automate threat classification** into 6 categories: phishing, malware, fraud, espionage, opsec_risk, safe
@@ -65,24 +65,24 @@ India's defence sector (CERT-Army) lacks an AI-enabled, structured platform to r
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 | Feature | Description |
 |---------|-------------|
-| 🧠 **6-Modality AI Analysis** | Text, URL, image, audio, video, and document analysis using Gemini 3 Flash |
-| 🔗 **URL Intelligence** | Google Search grounding + URL Context for real-time domain reputation |
-| 🎯 **Threat Scoring** | AI-generated 0–100 severity score with confidence metrics |
-| 📊 **Analytics Dashboard** | 6 interactive charts — classification distribution, severity trends, IOC rankings |
-| 📋 **Case Management Workbench** | Filterable incident queue with analyst controls (status, notes, assignment) |
-| 📄 **PDF Report Generation** | 9-section branded threat reports downloadable per incident |
-| 📸 **Camera/Mic Capture** | In-browser photo capture and audio recording for evidence submission |
-| 🔐 **Role-Based Access** | Guest (anonymous), Analyst, Admin roles with JWT authentication |
-| 🕵️ **Audit Trail** | Complete action history on every incident |
-| 🚀 **"Try It Now" Demo** | Landing page with pre-loaded threat samples for instant AI analysis |
+| **6-Modality AI Analysis** | Text, URL, image, audio, video, and document analysis using Gemini 3 Flash |
+| **URL Intelligence** | Google Search grounding + URL Context for real-time domain reputation |
+| **Threat Scoring** | AI-generated 0–100 severity score with confidence metrics |
+| **Analytics Dashboard** | 6 interactive charts — classification distribution, severity trends, IOC rankings |
+| **Case Management Workbench** | Filterable incident queue with analyst controls (status, notes, assignment) |
+| **PDF Report Generation** | 9-section branded threat reports downloadable per incident |
+| **Camera/Mic Capture** | In-browser photo capture and audio recording for evidence submission |
+| **Role-Based Access** | Guest (anonymous), Analyst, Admin roles with JWT authentication |
+| **Audit Trail** | Complete action history on every incident |
+| **"Try It Now" Demo** | Landing page with pre-loaded threat samples for instant AI analysis |
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
 | Service | URL |
 |---------|-----|

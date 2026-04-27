@@ -68,6 +68,17 @@
 | **flake8** | Python linting |
 | **Make** | Task runner (18 development + deployment commands) |
 
+## Hardware
+
+| Component | Specification |
+|-----------|--------------|
+| **Development Machine** | Apple MacBook (ARM64 / aarch64) |
+| **Production Hosting** | Google Cloud Run (serverless containers, auto-scaling) |
+| **Database Server** | Cloud SQL for PostgreSQL 15 (managed, asia-south1 region) |
+| **File Storage** | Google Cloud Storage (Standard class, asia-south1) |
+
+No specialized hardware is required. Satark is a fully cloud-hosted application. Both backend and frontend run as Docker containers on Google Cloud Run's serverless infrastructure, which auto-scales based on traffic.
+
 ## Key Design Choices
 
 | Decision | Choice | Rationale |

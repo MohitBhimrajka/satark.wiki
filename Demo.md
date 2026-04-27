@@ -1,6 +1,6 @@
 # Demo
 
-## 🌐 Live Application
+## Live Application
 
 | Service | URL |
 |---------|-----|
@@ -8,14 +8,28 @@
 | **Backend API** | [satark-backend-1094555524365.asia-south1.run.app](https://satark-backend-1094555524365.asia-south1.run.app) |
 | **API Documentation** | [/docs](https://satark-backend-1094555524365.asia-south1.run.app/docs) |
 
-## 🔑 Test Credentials
+## Test Credentials
 
 | Role | Email | Password |
 |------|-------|----------|
 | Admin | `admin@satark.gov.in` | `Admin@123` |
 | Analyst | `analyst@satark.gov.in` | `Analyst@123` |
 
-## 🎬 Demo Flow
+## Application Screenshots
+
+### Landing Page
+![Landing Page](images/screenshot-landing.png)
+
+### Login Page
+![Login Page](images/screenshot-login.png)
+
+### Dashboard (Admin View)
+![Dashboard](images/screenshot-dashboard.png)
+
+### Workbench (Analyst View)
+![Workbench](images/screenshot-workbench.png)
+
+## Demo Flow
 
 ### 1. Guest Submission (No Login Required)
 
@@ -69,7 +83,7 @@ On the deployed HTTPS URL:
 3. Go to **Audio tab** → Click **"Record Audio"** for voice evidence
 4. Submit for AI analysis
 
-## 📦 Source Code
+## Source Code
 
 **Repository:** [github.com/MohitBhimrajka/satark](https://github.com/MohitBhimrajka/satark)
 
@@ -85,4 +99,4 @@ make up                 # Start all services
 
 ---
 
-**[← References](References)** | **[🏠 Home](Home)**
+**[← References](References)** | **[Home](Home)**

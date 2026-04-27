@@ -1,10 +1,10 @@
-### 📋 Navigation
+### Navigation
 
-**[🏠 Home](Home)**
+**[Home](Home)**
 
 ---
 
-**📖 Report**
+**Report**
 
 - [Introduction](Introduction)
 - [Objectives & Scope](Objectives-and-Scope)
@@ -12,7 +12,7 @@
 
 ---
 
-**🏗️ Design & Architecture**
+**Design & Architecture**
 
 - [System Architecture](System-Architecture)
 - [Technologies Used](Technologies-Used)
@@ -20,14 +20,14 @@
 
 ---
 
-**💻 Development**
+**Development**
 
 - [Implementation](Implementation)
 - [Results & Output](Results)
 
 ---
 
-**📊 Analysis**
+**Analysis**
 
 - [Challenges & Limitations](Challenges)
 - [Future Scope](Future-Scope)
@@ -35,7 +35,7 @@
 
 ---
 
-**📎 Appendix**
+**Appendix**
 
 - [References](References)
 - [Demo](Demo)
